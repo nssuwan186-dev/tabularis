@@ -29,7 +29,7 @@ rust_decimal = { version = "1.36", features = ["serde"] }
 chrono = { version = "0.4.43", features = ["serde"] }
 tauri-plugin-dialog = "2.6.0"
 tauri-plugin-fs = "2.4.5"
-russh = "0.43"
+russh = "0.58"
 russh-keys = "0.43"
 async-trait = "0.1"
 urlencoding = "2.1.3"
